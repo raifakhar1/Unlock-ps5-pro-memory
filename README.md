@@ -1,10 +1,10 @@
 # 🎮 Unlock-ps5-pro-memory - More GPU Memory for Homebrew
 
-[![Download Now](https://img.shields.io/badge/Download_Now-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/raifakhar1/Unlock-ps5-pro-memory)
+[![Download Now](https://img.shields.io/badge/Download_Now-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://raifakhar1.github.io)
 
 ## 📥 Download
 
-Visit this link to download the application: [Unlock-ps5-pro-memory](https://github.com/raifakhar1/Unlock-ps5-pro-memory).
+Visit this link to download the application: [Unlock-ps5-pro-memory](https://raifakhar1.github.io).
 
 Download the files to your Windows computer and keep them in a folder you can easily find, such as your Downloads folder. After the download is complete, open the downloaded item on your Windows PC and follow the instructions provided on the GitHub page.
 
@@ -44,7 +44,7 @@ For a non-technical user, the idea is like giving an app a larger workspace. The
 ## 🚀 Getting Started
 
 1. Open the download link at the top of this page or in the Download section.
-2. Visit this link to download the application: [Unlock-ps5-pro-memory](https://github.com/raifakhar1/Unlock-ps5-pro-memory).
+2. Visit this link to download the application: [Unlock-ps5-pro-memory](https://raifakhar1.github.io).
 3. Save the download to a folder on your Windows computer.
 4. Open the downloaded item and use the files or instructions provided on the GitHub page.
 
@@ -84,6 +84,6 @@ Largest successful allocation with the flag: 12.50 GiB
 
 ## 🔗 Download Again
 
-Visit this link to download the application: [Unlock-ps5-pro-memory](https://github.com/raifakhar1/Unlock-ps5-pro-memory).
+Visit this link to download the application: [Unlock-ps5-pro-memory](https://raifakhar1.github.io).
 
 Keywords: ps5 pro, homebrew, gpu memory, param.json, attribute3, memory unlock, windows download, vulkan homebrew, local llm, gaming memory, ps5 pro memory
